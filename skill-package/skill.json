@@ -1,0 +1,49 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Mute Control",
+          "summary": "Mute and unmute your device with a secret password phrase.",
+          "description": "A private skill that toggles device mute state using a secret password phrase you set via environment variable. Say the password once to mute, again to unmute.",
+          "keywords": [
+            "mute",
+            "volume",
+            "password"
+          ],
+          "examplePhrases": [
+            "Alexa, open mute control"
+          ],
+          "smallIconUri": "",
+          "largeIconUri": ""
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "1. Set SECRET_PASSWORD env var in Lambda. 2. Optionally set SILENCE_AUDIO_URL to an HTTPS-hosted silent MP3. 3. Say 'Alexa, open mute control'. 4. Say your password phrase to toggle mute.",
+      "category": "PRODUCTIVITY_AND_UTILITIES",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "sourceDir": "lambda"
+        },
+        "interfaces": [
+          {
+            "type": "AUDIO_PLAYER"
+          }
+        ]
+      }
+    },
+    "permissions": [],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {}
+    },
+    "manifestVersion": "1.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "alexa-mute-skill",
+  "version": "1.0.0",
+  "description": "Alexa skill that mutes/unmutes device with a secret password phrase",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.89.0",
+    "ask-sdk-s3-persistence-adapter": "^2.1.0"
+  }
+}

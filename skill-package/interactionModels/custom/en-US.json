@@ -1,0 +1,47 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "mute control",
+      "intents": [
+        {
+          "name": "PhraseIntent",
+          "description": "Captures any spoken phrase and checks it against the secret password",
+          "slots": [
+            {
+              "name": "phrase",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{phrase}"
+              ]
+            }
+          ],
+          "samples": [
+            "{phrase}"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    },
+    "dialog": {
+      "delegationStrategy": "SKILL_RESPONSE",
+      "intents": []
+    },
+    "prompts": []
+  }
+}
