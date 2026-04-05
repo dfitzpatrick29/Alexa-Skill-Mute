@@ -13,9 +13,7 @@
           ],
           "examplePhrases": [
             "Alexa, open mute control"
-          ],
-          "smallIconUri": "",
-          "largeIconUri": ""
+          ]
         }
       },
       "isAvailableWorldwide": false,
